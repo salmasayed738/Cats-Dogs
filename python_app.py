@@ -250,7 +250,7 @@ def load_model():
 
 def predict(img):
     img = img.resize((IMG_SIZE, IMG_SIZE))
-    x = np.array(img, dtype="float32") / 255.0
+    x = np.array(img, dtype="float32")
     x = np.expand_dims(x, axis=0)
 
     prediction = load_model().predict(x, verbose=0)[0][0]
